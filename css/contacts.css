@@ -1,0 +1,52 @@
+.contact-block {
+    display: block;
+    margin: 0 auto;
+    background-color: #fff;
+    width: 65%;
+    border-radius: 10px;
+  }
+
+  .contact-block__left, .contact-block__right {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .contact-block__left{
+    text-align: left;
+
+    gap: 2rem;
+    padding: 35px 10px 35px 30px;
+  }
+  .contact-block__content {
+    display: flex;
+    align-items: center;
+    
+  }
+  .contact-block__left-block {
+    font-size: 20px;
+    line-height: 1.5rem;
+  }
+  .contact-block__right img {
+    border-radius: 0 10px 10px 0;
+  }
+
+  @media(max-width: 1200px){
+    .contact-block{
+        width: 75%;
+    }
+  }
+  @media(max-width: 1000px){
+    .contact-block{
+        width: 90%;
+    }
+  }
+  @media(max-width: 860px){
+    .contact-block{
+        width: 100%;
+    }
+  }
+  @media(max-width: 860px){
+    .contact-block__content{
+        flex-direction: column;
+    }
+  }

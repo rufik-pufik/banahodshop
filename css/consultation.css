@@ -1,0 +1,191 @@
+.consultation-block {
+    display: block;
+    margin: 0 auto;
+    background-color: #fff;
+    width: 65%;
+    border-radius: 10px;
+  }
+
+  .consultation-block__content {
+    display: flex;
+    align-items: center;
+    
+  }
+  .consultation-form {
+    width: 100%;
+    padding: 30px;
+  }
+  
+  .form-group {
+    margin-bottom: 25px;
+    position: relative;
+  }
+  
+  .form-group.full-width {
+    width: 100%;
+  }
+  
+  .input-with-icon {
+    display: flex;
+    align-items: center;
+  }
+  
+  .floating-label {
+    position: relative;
+    flex: 1;
+  }
+
+  
+  .form-input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+  }
+  
+  .form-input:focus {
+    outline: none;
+    border-color: var(--color-title);
+  }
+  
+  .form-input.borderless {
+    border: none;
+    padding: 15px;
+    width: 100%;
+  }
+  
+  .form-input.borderless:focus {
+    border: none;
+    outline: none;
+  }
+  
+  
+  
+  .bordered-group {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+  }
+  
+  .contact-fields {
+    flex: 1;
+    display: flex;
+    width: 100%;
+  }
+  
+  .contact-field {
+    flex: 1;
+    padding: 0;
+    position: relative;
+    width: 33.333%;
+  }
+  
+  .contact-field:not(:last-child) {
+    border-right: 1px solid #f0f0f0;
+  }
+  
+
+  
+  .group-edit {
+    margin-left: 15px;
+    align-self: center;
+    padding: 15px;
+  }
+  
+  .participants-group .input-with-icon {
+    width: 100%;
+  }
+  
+  .checkboxes-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    gap: 10px;
+  }
+  
+  .checkbox {
+    display: none;
+  }
+  
+  .checkmark {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 4px;
+    position: relative;
+    transition: border-color 0.3s ease;
+  }
+  
+  .checkbox:checked + .checkmark {
+    background-color: var(--color-title);
+    border-color: var(--color-title);
+  }
+  
+  .checkbox:checked + .checkmark::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 2px;
+    width: 6px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  
+
+  
+  @media (max-width: 768px) {
+    .consultation-block {
+      width: 90%;
+    }
+    
+    .consultation-form {
+      padding: 20px;
+    }
+    
+    .bordered-group {
+      flex-direction: column;
+    }
+    
+    .contact-fields {
+      flex-direction: column;
+    }
+    
+    .contact-field {
+      width: 100%;
+    }
+    
+    .contact-field:not(:last-child) {
+      border-right: none;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .group-edit {
+      margin-left: 0;
+      margin-top: 15px;
+      align-self: flex-end;
+    }
+    
+    .input-with-icon {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    
+    .edit-icon {
+      align-self: flex-end;
+      margin-top: 10px;
+    }
+  }

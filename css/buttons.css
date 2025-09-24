@@ -1,0 +1,6 @@
+.btn{ 
+    border: 2px solid var(--color-descr);
+    border-radius: 50px;
+    background-color: var(--color-title);
+    padding: 15px 25px;
+}

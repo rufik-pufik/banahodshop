@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вакансии - БАНАХОД</title>
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__container">
+                <nav class="header__nav">
+                    <div class="header__logo">
+                        <a href="index.html" class="header__logo-link"><img src="images/logo.png" alt="БАНАХОД"></a>
+                    </div>
+                    <ul class="header__menu">
+                        <li class="header__menu-item">
+                            <a href="index.html" class="header__menu-link ">О нас</a>
+                        </li>
+                        <li class="header__menu-item ">
+                            <a href="news.html" class="header__menu-link">Новости</a>
+                        </li>
+                        <li class="header__menu-item ">
+                            <a href="products.html" class="header__menu-link ">Товары</a>
+                        </li>
+                        <li class="header__menu-item nav-active">
+                            <a href="jobs.html" class="header__menu-link ">Работа в БАНАХОД</a>
+                        </li>
+                        <li class="header__menu-item">
+                            <a href="contacts.html" class="header__menu-link">Контакты</a>
+                        </li>
+                    </ul>
+                </nav>
+                <li class="header__menu-item ">
+                    <a href="consultation.html" class="header__menu-link">Оставить заявку</a>
+                </li>
+                <button class="header__burger" aria-label="Открыть меню">
+                    <span class="header__burger-line"></span>
+                    <span class="header__burger-line"></span>
+                    <span class="header__burger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <style>
+        .jobs{
+            display: flex;
+            flex-direction: column;
+        }
+        .jobs-img{
+            width: 50%;
+        }
+
+        @media(max-width: 768px){
+            .jobs-img{
+                width: 90%;
+            }
+        }
+    </style>
+    <main class="main jobs">
+        <div class="container">
+            <div class="main__container">
+                <h1 class="title">ВАКАНСИЯ</h1>
+                
+            </div>
+        </div>
+        <div class="jobs-img">
+            <img src="images/jobs.png" class="pc-img" alt="">
+            <img src="images/jobs-mobile.png" class="mobile-img" alt="">
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer__left descr">
+                    <span>Барышева Руфина</span>
+                    <br>
+                    <span>БП24Д309а</span>
+                </div>
+                <div class="footer__right">
+                    <img src="images/footer-logo.svg" alt="logo">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

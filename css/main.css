@@ -1,0 +1,39 @@
+.main {
+    background-image:  url('../images/main-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 850px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.main-first {
+    background-image:  url('../images/first-main-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.main__container {
+    padding: 0 20px;
+}
+
+
+
+
+@media(max-width: 768px){
+    .main__container{
+        padding: 0;
+    }
+    .main{
+        min-height: 600px;
+        height: 100%;
+        padding: 150px 0;
+    }
+    .main {
+        background-color: #fc808e;
+        background-image: none;
+    }
+}
